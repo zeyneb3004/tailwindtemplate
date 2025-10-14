@@ -1,0 +1,11 @@
+@import "tailwindcss";
+#root {
+margin: 0;
+padding: 0;
+}
+.app{
+  background-image: url("https://assets.turbologo.com/blog/tr/2019/11/19134500/Mercedes-Benz-logo-cover.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+height: 900px;
+}
